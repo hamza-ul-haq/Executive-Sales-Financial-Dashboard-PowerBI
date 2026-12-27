@@ -2,7 +2,7 @@
 
 **A Power BI report that brings sales and financial KPIs into one view for management.**
 
-![Dashboard Preview](executive_dashboard.png)
+![Dashboard Preview](Executive-Sales-Financial-Dashboard.png)
 
 ## Project Overview
 
